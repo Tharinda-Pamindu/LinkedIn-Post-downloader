@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Download LinkedIn posts, videos, and PDFs easily with our modern, fast, and secure downloader tool.">
+  <title>LinkedIn Content Downloader - Download Posts, Videos & PDFs</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <span class="logo-icon">📥</span>
+        <span>LinkedIn Downloader</span>
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#download">Download</a></li>
+          <li><a href="#features">Features</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero section">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Download LinkedIn Content Instantly</h1>
+        <p>Save posts, videos, and PDFs from LinkedIn with just a link. Fast, secure, and completely free.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Section -->
+  <section id="download" class="download-section section">
+    <div class="container">
+      <div class="download-card">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Start Downloading</h2>
+        <form class="download-form" id="downloadForm">
+          <div class="form-group">
+            <label for="linkedinUrl" class="form-label">LinkedIn URL</label>
+            <input type="url" id="linkedinUrl" class="form-input" placeholder="https://www.linkedin.com/posts/..."
+              required>
+          </div>
+
+          <div class="form-group">
+            <label for="contentType" class="form-label">Content Type</label>
+            <select id="contentType" class="form-select">
+              <option value="auto">Auto Detect</option>
+              <option value="post">Post</option>
+              <option value="image">Image</option>
+              <option value="video">Video</option>
+              <option value="pdf">PDF</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-download" id="downloadBtn">
+            <span id="btnText">Download Now</span>
+            <span id="btnIcon">⬇️</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features section">
+    <div class="container">
+      <h2>Why Choose Our Downloader?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Lightning Fast</h3>
+          <p>Download your content in seconds with our optimized processing engine.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Secure & Private</h3>
+          <p>Your data is never stored. All processing happens securely and privately.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>High Quality</h3>
+          <p>Get the best quality available for videos and images, no compression.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Mobile Friendly</h3>
+          <p>Works perfectly on all devices - desktop, tablet, and mobile.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🆓</div>
+          <h3>100% Free</h3>
+          <p>No hidden fees, no subscriptions. Completely free to use forever.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3>Multiple Formats</h3>
+          <p>Download posts, videos, PDFs, and images in various formats.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="logo">
+          <span class="logo-icon">📥</span>
+          <span>LinkedIn Downloader</span>
+        </div>
+
+        <ul class="social-links">
+          <li><a href="#" aria-label="Twitter">🐦</a></li>
+          <li><a href="#" aria-label="GitHub">💻</a></li>
+          <li><a href="#" aria-label="LinkedIn">💼</a></li>
+        </ul>
+
+        <p>&copy; 2025 LinkedIn Downloader. All rights reserved.</p>
+        <p style="font-size: 0.75rem; color: var(--text-muted);">
+          This tool is for educational purposes. Please respect LinkedIn's Terms of Service.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
